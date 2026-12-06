@@ -1,0 +1,8 @@
+/* Cookie-Hinweis und Link "Cookie-Einstellungen" im Footer */
+.cookie-banner{position:fixed;left:0;right:0;bottom:0;z-index:20;max-height:80vh;overflow-y:auto;background:var(--surface);border-top:3px solid var(--brand);box-shadow:0 -4px 16px rgba(0,0,0,.18);padding:1rem 0 calc(1.25rem + env(safe-area-inset-bottom,0px))}
+.cookie-title{font:700 1.25rem Georgia,"Times New Roman",serif;margin:0 0 .5rem}
+.cookie-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1rem}
+.cookie-details{margin-top:1rem;padding-top:.5rem;border-top:1px solid var(--line)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+footer .link-btn{appearance:none;background:none;border:0;padding:.5rem 0;min-height:44px;font:inherit;color:var(--brand);text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
+footer .link-btn:hover{text-decoration-thickness:.15em}
