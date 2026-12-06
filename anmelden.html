@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anmelden – Sparrowhawk Planner</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="shop.css">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site">
+<div class="wrap">
+<a class="brand" href="index.html" aria-label="Sparrowhawk Planner, Startseite">
+<img src="assets/logo.png" alt="" width="72" height="72">Sparrowhawk Planner</a>
+<nav aria-label="Hauptnavigation"><ul>
+<li><a href="index.html">Start</a></li><li><a href="preise.html">Preise</a></li><li><a href="ueber-uns.html">Über uns</a></li><li><a href="lizenz.html">Lizenz</a></li><li><a href="kontakt.html">Kontakt</a></li><li><a href="anmelden.html" aria-current="page">Anmelden</a></li>
+</ul></nav>
+</div>
+</header>
+
+<main id="main" tabindex="-1"><div class="wrap">
+<section>
+<h1>Anmelden</h1>
+<p class="note">Gemockte Anmeldung für das Übungsprojekt. Es gibt kein echtes Konto, jede Eingabe funktioniert.</p>
+
+<div id="fehler" class="errsum" role="alert" tabindex="-1" hidden>
+<h2>Bitte korrigieren Sie folgende Angaben</h2>
+<ul></ul>
+</div>
+
+<form id="login" novalidate>
+<label for="l-email">E-Mail (Pflichtfeld)</label>
+<input id="l-email" name="email" type="email" autocomplete="username" required data-name="E-Mail"><span class="err" id="e-l-email"></span>
+<label for="l-pw">Passwort (Pflichtfeld)</label>
+<input id="l-pw" name="passwort" type="password" autocomplete="current-password" required data-name="Passwort"><span class="err" id="e-l-pw"></span>
+<p class="hint">Ein Passwortmanager und Einfügen aus der Zwischenablage sind erlaubt.</p>
+<p><button class="btn" type="submit">Anmelden</button></p>
+<p id="login-status" role="status" aria-live="polite"></p>
+</form>
+<p>Noch kein Konto? <a href="kaufen.html">Tarif bestellen und 14 Tage testen</a>.</p>
+</section>
+</div></main>
+
+<footer><div class="wrap">
+<ul>
+<li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li><li><a href="lizenz.html">Lizenz</a></li><li><a href="barrierefreiheit.html">Barrierefreiheit</a></li><li><a href="quellen.html">Medienquellen</a></li>
+</ul>
+<p>© 2026 Sparrowhawk GmbH (fiktiv). Übungsprojekt, nur für Unternehmer (B2B), Preise zzgl. USt.</p>
+</div></footer>
+<script src="shop.js"></script>
+</body>
+</html>
